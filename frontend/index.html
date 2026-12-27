@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ShopEase — Discover Products That Inspire Your Everyday</title>
+  <meta name="description" content="Explore thoughtfully selected products, discover exciting collections, and enjoy a seamless shopping experience with ShopEase.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="site-nav"></header>
+  <div id="notice" hidden></div>
+
+  <main>
+    <!-- Reelmark-Inspired ShopEase Hero Section -->
+    <section class="rm-hero" aria-labelledby="hero-heading">
+      <div class="rm-hero-top">
+        <div class="rm-badge">
+          <span class="rm-badge-dot" aria-hidden="true"></span>
+          Your Everyday Shopping Destination
+        </div>
+
+        <h1 class="rm-headline" id="hero-heading">
+          Discover Products<br>
+          <span class="rm-headline-accent">That Inspire</span> Your Everyday
+        </h1>
+
+        <p class="rm-subtitle">
+          Explore thoughtfully selected products, discover exciting collections, and enjoy a seamless shopping experience with ShopEase.
+        </p>
+
+        <!-- Decorative hand-drawn left note & arrow -->
+        <div class="rm-doodle rm-doodle-left" aria-hidden="true">
+          <span class="rm-note">Find your favorites</span>
+          <svg class="rm-arrow" width="76" height="58" viewBox="0 0 76 58">
+            <path d="M12 6 C 14 28, 30 42, 62 46" />
+            <path d="M51 39 L 64 46 L 52 53" />
+          </svg>
+        </div>
+
+        <!-- Decorative hand-drawn right note & arrow -->
+        <div class="rm-doodle rm-doodle-right" aria-hidden="true">
+          <span class="rm-note">Shop smarter</span>
+          <svg class="rm-arrow" width="74" height="56" viewBox="0 0 74 56">
+            <path d="M60 5 C 58 26, 42 40, 14 45" />
+            <path d="M24 37 L 12 45 L 25 51" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Curved Infinite Product Carousel -->
+      <div class="rm-carousel-section">
+        <div
+          class="rm-carousel"
+          id="rm-carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Featured ShopEase products"
+          tabindex="0"
+        >
+          <div class="rm-carousel-track" id="rm-carousel-track"></div>
+        </div>
+      </div>
+
+      <!-- Hero CTA with Dashed Pill Outline -->
+      <div class="rm-cta-wrap">
+        <div class="rm-cta-anchor">
+          <div class="rm-cta-ring">
+            <a class="rm-cta-btn" href="/products.html">
+              Explore Collection
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m13 6 6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="rm-doodle rm-doodle-cta" aria-hidden="true">
+            <svg class="rm-arrow" width="44" height="28" viewBox="0 0 44 28">
+              <path d="M40 8 C 28 20, 16 20, 5 14" />
+              <path d="M13 10 L 4 14 L 11 21" />
+            </svg>
+            <span class="rm-note">Your next favorite awaits</span>
+          </div>
+        </div>
+
+        <span class="rm-drag-hint">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18-6-6 6-6"/>
+            <path d="m15 6 6 6-6 6"/>
+          </svg>
+          Drag or swipe to explore · Click any piece to view
+        </span>
+      </div>
+    </section>
+
+    <!-- Preserved Customer Favourites Grid -->
+    <section class="section wrap" id="best-sellers">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Edit</span>
+          <h2>Customer favourites</h2>
+        </div>
+        <a href="/products.html">View all products →</a>
+      </div>
+      <div id="featured" class="grid"></div>
+    </section>
+
+    <!-- Minimal About / Brand Promise Band -->
+    <section class="about-band" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <span class="eyebrow">About ShopEase</span>
+          <h2>Quality essentials, curated without the clutter.</h2>
+          <p>
+            Every item in our catalog is chosen for lasting design, dependable craft, and everyday usefulness—backed by a simple, secure shopping experience from browsing to doorstep.
+          </p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3 2.7 5.5L21 9.4l-4.5 4.4 1 6.2L12 17l-5.5 3 1-6.2L3 9.4l6.3-.9L12 3Z"/>
+              </svg>
+            </span>
+            <h3>Curated Finds</h3>
+            <p>Thoughtful pieces across tech, home, apparel, and accessories.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="10" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <h3>Seamless Cart</h3>
+            <p>Synced MongoDB accounts, live stock checks, and effortless checkout.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/>
+                <path d="M3 7h11v10H3z"/>
+                <path d="M14 10h4l3 3v4h-7z"/>
+                <circle cx="7.5" cy="17.5" r="1.5"/>
+                <circle cx="17.5" cy="17.5" r="1.5"/>
+              </svg>
+            </span>
+            <h3>Reliable Delivery</h3>
+            <p>Clear order tracking and history inside your ShopEase profile.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/hero.js"></script>
+  <script src="/js/products.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/checkout.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>
